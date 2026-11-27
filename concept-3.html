@@ -268,7 +268,6 @@ footer .cols a{display:block;margin-bottom:8px;text-decoration:none}footer .cols
   <button class="ic" id="sbtn" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
   <a class="ic" href="#/shop?wish=1" aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><b id="wc"></b></a>
   <button class="ic" id="bbtn" aria-label="Open bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><b id="bc"></b></button>
-  <a class="btn ghost sm studio-btn" href="#/studio">Seller studio</a>
  </div>
 </div></header>
 
@@ -326,7 +325,7 @@ footer .cols a{display:block;margin-bottom:8px;text-decoration:none}footer .cols
    <details><summary>Which sizes are available?</summary><p>XS to XXL are shown in this concept, plus a custom-fit note. Vastrè will publish the real size chart. <span class="tagc">STORE TO CONFIRM</span></p></details>
    <details><summary>What does delivery cost and how long does it take?</summary><p>Shipping is added at checkout once Vastrè sets its rates and areas. <span class="tagc">STORE TO CONFIRM</span></p></details>
    <details><summary>Can I return or exchange?</summary><p>The exchange policy will be shown here and on every product page. <span class="tagc">STORE TO CONFIRM</span></p></details>
-   <details><summary>Why do some pieces say &ldquo;Price on request&rdquo;?</summary><p>Five pieces come from Vastrè's Instagram and don't have a published price yet. The seller adds it in Seller studio and the piece becomes buyable instantly.</p></details>
+   <details><summary>Why do some pieces say &ldquo;Price on request&rdquo;?</summary><p>Five pieces come from Vastrè's Instagram and don't have a published price yet. Message us on Instagram for the price.</p></details>
   </div>
  </section>
 </div>
@@ -340,7 +339,7 @@ footer .cols a{display:block;margin-bottom:8px;text-decoration:none}footer .cols
   <div><h4>Vastrè</h4><p style="line-height:1.6;opacity:.85">The Art of Dressing Beautifully. Women's ethnic wear, finished by hand.</p></div>
   <div><h4>Shop</h4><a href="#/shop">Shop all</a><a href="#/shop?col=Champagne">Champagne</a><a href="#/shop?col=Crimson">Crimson</a><a href="#/shop?wish=1">Wishlist</a></div>
   <div><h4>Help</h4><a href="#/orders">Track your order</a><a href="https://ig.me/m/vastreclothing" target="_blank" rel="noopener">Message us</a><a href="https://drive.google.com/file/d/1KA081QKavJYb_gkwGHFZdTG2FyAFE5hh/view" target="_blank" rel="noopener">Catalogue (PDF)</a></div>
-  <div><h4>For the seller</h4><a href="#/studio">Seller studio</a><a href="https://www.instagram.com/vastreclothing/" target="_blank" rel="noopener">Instagram</a><a href="https://chat.whatsapp.com/CdtclffMYWyLp5UHx7xMiM" target="_blank" rel="noopener">Vastrè Family</a></div>
+  <div><h4>Follow</h4><a href="https://www.instagram.com/vastreclothing/" target="_blank" rel="noopener">Instagram</a><a href="https://chat.whatsapp.com/CdtclffMYWyLp5UHx7xMiM" target="_blank" rel="noopener">Vastrè Family</a></div>
  </div>
  <p class="disc">Concept online store by Kavimir &middot; Not the official site &middot; Demo checkout: no payment is taken and orders are saved only in this browser &middot; Photos, names and MRPs from Vastrè's own Instagram and catalogue. Five Instagram pieces show &ldquo;Price on request&rdquo; because no price is published.</p>
 </div></footer>
@@ -437,7 +436,7 @@ function pdp(id){const p=P(id);if(!p||S.hidden.includes(id)){app.innerHTML='<div
   <p class="d">${esc(p.t)}</p><div class="c" style="color:var(--muted);font-size:.9rem">${esc(p.cut)}</div>
   ${p.mrp?`<div class="opt"><h4><span>Size</span><span class="tagc">SIZE CHART: STORE TO CONFIRM</span></h4><div class="sizes" role="group" aria-label="Size">${SIZES.map(s=>`<button aria-pressed="false" data-s="${s}">${s}</button>`).join('')}</div><div class="err" id="serr"></div></div>
   <div class="opt"><h4>Quantity</h4><div class="qty"><button id="qm" aria-label="Fewer">−</button><span id="qv">1</span><button id="qp" aria-label="More">+</button></div></div>
-  <div class="buy"><button class="btn fill" id="addb">Add to bag</button><button class="btn ghost" id="buyn">Buy now</button></div>`:`<div class="buy"><a class="btn fill" href="https://ig.me/m/vastreclothing" target="_blank" rel="noopener">Ask for the price on Instagram</a></div><p class="hint" style="margin-top:12px">The seller can set this price in Seller studio and it becomes buyable here.</p>`}
+  <div class="buy"><button class="btn fill" id="addb">Add to bag</button><button class="btn ghost" id="buyn">Buy now</button></div>`:`<div class="buy"><a class="btn fill" href="https://ig.me/m/vastreclothing" target="_blank" rel="noopener">Ask for the price on Instagram</a></div>`}
   <div class="assure"><div><b>Packed by hand</b>Steamed and checked on dispatch day</div><div><b>Track your order</b>Every status, from confirmed to delivered</div><div><b>Shipping</b>Rates and areas <span class="tagc">STORE TO CONFIRM</span></div><div><b>Exchanges</b>Policy <span class="tagc">STORE TO CONFIRM</span></div></div>
  </div></div>
  <div class="rel"><span class="ov">You may also like</span><div class="grid" style="margin-top:20px" id="rel"></div></div></div>`;
@@ -496,7 +495,7 @@ function done(id){const o=S.orders.find(x=>x.id===id);if(!o){orders();return}
 // ---------- orders ----------
 const ST=['Confirmed','Packed on dispatch day','Shipped','Delivered'];
 function orders(){document.title='Your orders | Vastrè';
- app.innerHTML=`<div class="view"><div class="crumb"><a href="#/">Home</a> / Track order</div><h1 style="font-size:clamp(2.4rem,4.4vw,3.6rem);margin-bottom:24px">Your <em>orders</em></h1>${S.orders.length?S.orders.map(o=>`<div class="ord"><div class="oh"><div><b>${o.id}</b><div class="hint">${new Date(o.date).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})} &middot; ${esc(o.pay)}</div></div><div style="font-family:'Cormorant Garamond';font-size:1.5rem">${inr(o.total)}</div></div><div class="mini">${o.items.map(i=>`<img src="${src(i.img)}" alt="${esc(i.n)}" title="${esc(i.n)} · ${esc(i.size)} · ×${i.q}">`).join('')}</div><div class="tl">${ST.map((s,i)=>`<div class="${i<=o.status?'dn':''}">${s}</div>`).join('')}</div></div>`).join(''):'<div class="empty">No orders yet in this browser. Place a demo order to see tracking here.<br><br><a class="btn fill sm" href="#/shop">Shop now</a></div>'}<p class="hint" style="margin-top:14px">Tip: open Seller studio &rarr; Orders and move an order forward to see this timeline update.</p></div>`}
+ app.innerHTML=`<div class="view"><div class="crumb"><a href="#/">Home</a> / Track order</div><h1 style="font-size:clamp(2.4rem,4.4vw,3.6rem);margin-bottom:24px">Your <em>orders</em></h1>${S.orders.length?S.orders.map(o=>`<div class="ord"><div class="oh"><div><b>${o.id}</b><div class="hint">${new Date(o.date).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})} &middot; ${esc(o.pay)}</div></div><div style="font-family:'Cormorant Garamond';font-size:1.5rem">${inr(o.total)}</div></div><div class="mini">${o.items.map(i=>`<img src="${src(i.img)}" alt="${esc(i.n)}" title="${esc(i.n)} · ${esc(i.size)} · ×${i.q}">`).join('')}</div><div class="tl">${ST.map((s,i)=>`<div class="${i<=o.status?'dn':''}">${s}</div>`).join('')}</div></div>`).join(''):'<div class="empty">No orders yet in this browser. Place a demo order to see tracking here.<br><br><a class="btn fill sm" href="#/shop">Shop now</a></div>'}</div>`}
 // ---------- seller studio ----------
 function studio(tab){document.title='Seller studio | Vastrè';const A=all();
  const rev=S.orders.reduce((a,o)=>a+o.total,0);
